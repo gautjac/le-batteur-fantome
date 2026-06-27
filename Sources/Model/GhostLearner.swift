@@ -74,7 +74,9 @@ struct GhostLearner {
         var seen = Set<Int>()
 
         let toks = pattern.tokens
-        guard !toks.isEmpty else { trained = false; return }
+        // A pattern with no actual hits (empty *or* all-silent) teaches nothing — a
+        // silent seed must not count as a trained ghost.
+        guard toks.contains(where: { $0 != 0 }) else { trained = false; return }
 
         // Treat the pattern as a *loop*: wrap context around the bar end so the
         // ghost learns how your last step leads back into the downbeat. We unroll
@@ -85,7 +87,7 @@ struct GhostLearner {
 
         for i in 0..<(n * laps) {
             let next = extended[i + maxOrder]   // the token to predict
-            let pos = (i) % stepsPerBar         // bar position of `next`
+            let pos = (i + maxOrder) % stepsPerBar   // bar position of `next` itself
             seen.insert(next)
             marginal[next, default: 0] += 1
 
