@@ -1,0 +1,538 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		085A4A65443FFB983D8CE420 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6926FC292CA043871ADFACA3 /* ContentView.swift */; };
+		1AD7346460F1ECA4FB6F58DA /* SavedGroovesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17A942F2E3ADBCFC0B59286D /* SavedGroovesView.swift */; };
+		1F49F81F31667E9A406549ED /* GroovePersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 838ADD4F81BD4DF55EC3769F /* GroovePersistence.swift */; };
+		60470FECD4A3531E938A5A27 /* StepGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6BDC4A7BD3DCC83B551E6F7 /* StepGridView.swift */; };
+		68C7648F5AA8A6B5A81DF87F /* Groove.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E956FFD6F9B8E39D529778 /* Groove.swift */; };
+		70435B95D471AA7F09DE48E1 /* GhostEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F582046DE89952120839297 /* GhostEngine.swift */; };
+		75BFC6786F2665536316CC94 /* LeBatteurFantomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77211C991C8B4172C9A54333 /* LeBatteurFantomeApp.swift */; };
+		831A6BFB2F889699DFCA6BDD /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D127176858D23862806CD2 /* Theme.swift */; };
+		8D8AFD01566BD0951A3ECAF1 /* GhostLearnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75503BD3BC4DE059BC5FE645 /* GhostLearnerTests.swift */; };
+		8F2E7E5B0C5C1357F2EAA1B7 /* GhostLearner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8975D45B92F54FC4201D863 /* GhostLearner.swift */; };
+		99CE194B939FF7836E242B39 /* ControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF747771E3D28000AE4C26BA /* ControlsView.swift */; };
+		B860094147E8789808360C8E /* KeyCatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4399CD793B08D383433C2CA1 /* KeyCatcher.swift */; };
+		B92AEF9822604955DA250CE4 /* SeancePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDB717604E3D181BEF4F8FC1 /* SeancePanel.swift */; };
+		B942A2CD55971018F5CD9B5C /* DrumVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31AA26EA8F3062EA72BC692C /* DrumVoice.swift */; };
+		C56B5D963B2434E444566DDD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47494A2C32FBCC127CEB3DCA /* Assets.xcassets */; };
+		F5C8CB52964C7CB3CD52FCA0 /* Seance.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2C47AB0CE3565DE805644DB /* Seance.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A7C992A566C8E357DA19355F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE4F2F986AEF546F1692B599 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F5375A61F077D245397CEF67;
+			remoteInfo = LeBatteurFantome;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		09D127176858D23862806CD2 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		17A942F2E3ADBCFC0B59286D /* SavedGroovesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedGroovesView.swift; sourceTree = "<group>"; };
+		20CF49FF6BCC7A22E15D60D3 /* LeBatteurFantome.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LeBatteurFantome.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A6CA0458A7D1ADB36E05C17 /* LeBatteurFantomeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LeBatteurFantomeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		31AA26EA8F3062EA72BC692C /* DrumVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrumVoice.swift; sourceTree = "<group>"; };
+		3F582046DE89952120839297 /* GhostEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostEngine.swift; sourceTree = "<group>"; };
+		4399CD793B08D383433C2CA1 /* KeyCatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyCatcher.swift; sourceTree = "<group>"; };
+		47494A2C32FBCC127CEB3DCA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6926FC292CA043871ADFACA3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		75503BD3BC4DE059BC5FE645 /* GhostLearnerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostLearnerTests.swift; sourceTree = "<group>"; };
+		77211C991C8B4172C9A54333 /* LeBatteurFantomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeBatteurFantomeApp.swift; sourceTree = "<group>"; };
+		838ADD4F81BD4DF55EC3769F /* GroovePersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroovePersistence.swift; sourceTree = "<group>"; };
+		A2C47AB0CE3565DE805644DB /* Seance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Seance.swift; sourceTree = "<group>"; };
+		A2E956FFD6F9B8E39D529778 /* Groove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Groove.swift; sourceTree = "<group>"; };
+		A6BDC4A7BD3DCC83B551E6F7 /* StepGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepGridView.swift; sourceTree = "<group>"; };
+		BDB717604E3D181BEF4F8FC1 /* SeancePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeancePanel.swift; sourceTree = "<group>"; };
+		BF747771E3D28000AE4C26BA /* ControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsView.swift; sourceTree = "<group>"; };
+		DA6639522FC378685CE6B1A6 /* LeBatteurFantome.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LeBatteurFantome.entitlements; sourceTree = "<group>"; };
+		E8975D45B92F54FC4201D863 /* GhostLearner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostLearner.swift; sourceTree = "<group>"; };
+		EACA1137174FB75784F40A66 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1D5A6C99D11A0DD20B5213BF = {
+			isa = PBXGroup;
+			children = (
+				4B770E2FA4B4167755ED440E /* Sources */,
+				F48ABC8A3DAA594040312FE6 /* Tests */,
+				5A2C4CEBD97A208099FFCF9B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4B770E2FA4B4167755ED440E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5AEAEBACDCC5C3926D2EBAE5 /* App */,
+				B057D1C0F7356918AC07F7B5 /* Engine */,
+				B7AE984C4EBEA103AC49474B /* Model */,
+				6EB3505E20651627001667F0 /* Resources */,
+				724E8D79E0AB18221DC720F6 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5A2C4CEBD97A208099FFCF9B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20CF49FF6BCC7A22E15D60D3 /* LeBatteurFantome.app */,
+				2A6CA0458A7D1ADB36E05C17 /* LeBatteurFantomeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5AEAEBACDCC5C3926D2EBAE5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				77211C991C8B4172C9A54333 /* LeBatteurFantomeApp.swift */,
+				A2C47AB0CE3565DE805644DB /* Seance.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6EB3505E20651627001667F0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				47494A2C32FBCC127CEB3DCA /* Assets.xcassets */,
+				EACA1137174FB75784F40A66 /* Info.plist */,
+				DA6639522FC378685CE6B1A6 /* LeBatteurFantome.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		724E8D79E0AB18221DC720F6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6926FC292CA043871ADFACA3 /* ContentView.swift */,
+				BF747771E3D28000AE4C26BA /* ControlsView.swift */,
+				4399CD793B08D383433C2CA1 /* KeyCatcher.swift */,
+				17A942F2E3ADBCFC0B59286D /* SavedGroovesView.swift */,
+				BDB717604E3D181BEF4F8FC1 /* SeancePanel.swift */,
+				A6BDC4A7BD3DCC83B551E6F7 /* StepGridView.swift */,
+				09D127176858D23862806CD2 /* Theme.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B057D1C0F7356918AC07F7B5 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				31AA26EA8F3062EA72BC692C /* DrumVoice.swift */,
+				3F582046DE89952120839297 /* GhostEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		B7AE984C4EBEA103AC49474B /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				E8975D45B92F54FC4201D863 /* GhostLearner.swift */,
+				A2E956FFD6F9B8E39D529778 /* Groove.swift */,
+				838ADD4F81BD4DF55EC3769F /* GroovePersistence.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		F48ABC8A3DAA594040312FE6 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				75503BD3BC4DE059BC5FE645 /* GhostLearnerTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D5E03B1B6C3DD531527D8083 /* LeBatteurFantomeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 06DC24319086951C41E82B30 /* Build configuration list for PBXNativeTarget "LeBatteurFantomeTests" */;
+			buildPhases = (
+				306D4E0B9D34954B93A0D624 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA7461B65ABBA6B39D464AFB /* PBXTargetDependency */,
+			);
+			name = LeBatteurFantomeTests;
+			packageProductDependencies = (
+			);
+			productName = LeBatteurFantomeTests;
+			productReference = 2A6CA0458A7D1ADB36E05C17 /* LeBatteurFantomeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F5375A61F077D245397CEF67 /* LeBatteurFantome */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 736F29DAA476BB3955EC90FE /* Build configuration list for PBXNativeTarget "LeBatteurFantome" */;
+			buildPhases = (
+				EBCDD96DE0E7307CDCF3F2C8 /* Sources */,
+				CDE13F9E146A5F61E7049AFD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeBatteurFantome;
+			packageProductDependencies = (
+			);
+			productName = LeBatteurFantome;
+			productReference = 20CF49FF6BCC7A22E15D60D3 /* LeBatteurFantome.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BE4F2F986AEF546F1692B599 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D5E03B1B6C3DD531527D8083 = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+					F5375A61F077D245397CEF67 = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 03FE06373E2EFB9365336EA9 /* Build configuration list for PBXProject "LeBatteurFantome" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				fr,
+			);
+			mainGroup = 1D5A6C99D11A0DD20B5213BF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5A2C4CEBD97A208099FFCF9B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F5375A61F077D245397CEF67 /* LeBatteurFantome */,
+				D5E03B1B6C3DD531527D8083 /* LeBatteurFantomeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CDE13F9E146A5F61E7049AFD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C56B5D963B2434E444566DDD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		306D4E0B9D34954B93A0D624 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D8AFD01566BD0951A3ECAF1 /* GhostLearnerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBCDD96DE0E7307CDCF3F2C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				085A4A65443FFB983D8CE420 /* ContentView.swift in Sources */,
+				99CE194B939FF7836E242B39 /* ControlsView.swift in Sources */,
+				B942A2CD55971018F5CD9B5C /* DrumVoice.swift in Sources */,
+				70435B95D471AA7F09DE48E1 /* GhostEngine.swift in Sources */,
+				8F2E7E5B0C5C1357F2EAA1B7 /* GhostLearner.swift in Sources */,
+				68C7648F5AA8A6B5A81DF87F /* Groove.swift in Sources */,
+				1F49F81F31667E9A406549ED /* GroovePersistence.swift in Sources */,
+				B860094147E8789808360C8E /* KeyCatcher.swift in Sources */,
+				75BFC6786F2665536316CC94 /* LeBatteurFantomeApp.swift in Sources */,
+				1AD7346460F1ECA4FB6F58DA /* SavedGroovesView.swift in Sources */,
+				F5C8CB52964C7CB3CD52FCA0 /* Seance.swift in Sources */,
+				B92AEF9822604955DA250CE4 /* SeancePanel.swift in Sources */,
+				60470FECD4A3531E938A5A27 /* StepGridView.swift in Sources */,
+				831A6BFB2F889699DFCA6BDD /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA7461B65ABBA6B39D464AFB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F5375A61F077D245397CEF67 /* LeBatteurFantome */;
+			targetProxy = A7C992A566C8E357DA19355F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0CE21BE0FF9023A1BC48830F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		34484459442D89A03598A096 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"BUNDLE_LOADER[sdk=macosx*]" = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeBatteurFantomeTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = macosx;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeBatteurFantome.app/LeBatteurFantome";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/LeBatteurFantome.app/Contents/MacOS/LeBatteurFantome";
+			};
+			name = Debug;
+		};
+		8CFE07FAB41A5BF3AB73CCF7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"BUNDLE_LOADER[sdk=macosx*]" = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeBatteurFantomeTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = macosx;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeBatteurFantome.app/LeBatteurFantome";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/LeBatteurFantome.app/Contents/MacOS/LeBatteurFantome";
+			};
+			name = Release;
+		};
+		A28395B4D8F8EE72FCCE24C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		B9C4A1180F4A872494FACDDB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/Resources/LeBatteurFantome.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeBatteurFantome;
+				PRODUCT_NAME = LeBatteurFantome;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = macosx;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "";
+			};
+			name = Debug;
+		};
+		BCF11F666BE1D2EB8E23DD85 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/Resources/LeBatteurFantome.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeBatteurFantome;
+				PRODUCT_NAME = LeBatteurFantome;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = macosx;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03FE06373E2EFB9365336EA9 /* Build configuration list for PBXProject "LeBatteurFantome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CE21BE0FF9023A1BC48830F /* Debug */,
+				A28395B4D8F8EE72FCCE24C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		06DC24319086951C41E82B30 /* Build configuration list for PBXNativeTarget "LeBatteurFantomeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34484459442D89A03598A096 /* Debug */,
+				8CFE07FAB41A5BF3AB73CCF7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		736F29DAA476BB3955EC90FE /* Build configuration list for PBXNativeTarget "LeBatteurFantome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9C4A1180F4A872494FACDDB /* Debug */,
+				BCF11F666BE1D2EB8E23DD85 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BE4F2F986AEF546F1692B599 /* Project object */;
+}

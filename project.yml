@@ -1,0 +1,87 @@
+name: LeBatteurFantome
+options:
+  bundleIdPrefix: com.jac
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  developmentLanguage: fr
+
+knownRegions: [fr, en, Base]
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Jac's personal Apple ID team — stable identity keeps the signature stable.
+    DEVELOPMENT_TEAM: 9WZ66DZ69J
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_HARDENED_RUNTIME: YES
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+
+targets:
+  LeBatteurFantome:
+    type: application
+    supportedDestinations: [macOS]
+    deploymentTarget:
+      macOS: "26.0"
+    sources:
+      - path: Sources
+    resources:
+      - path: Sources/Resources/Assets.xcassets
+    entitlements:
+      path: Sources/Resources/LeBatteurFantome.entitlements
+      properties:
+        # Sandboxed: the app only needs audio out. No special entitlements beyond
+        # the sandbox itself; the synthesized drum voice plays through the default
+        # output device, which the sandbox permits.
+        com.apple.security.app-sandbox: true
+    info:
+      path: Sources/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: "Le Batteur fantôme"
+        CFBundleName: LeBatteurFantome
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleLocalizations: [fr, en]
+        NSHumanReadableCopyright: "© 2026 Jacques Gautreau"
+        LSApplicationCategoryType: public.app-category.music
+        ITSAppUsesNonExemptEncryption: false
+        NSMainStoryboardFile: ""
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LeBatteurFantome
+        PRODUCT_NAME: LeBatteurFantome
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+        COMBINE_HIDPI_IMAGES: YES
+
+  LeBatteurFantomeTests:
+    type: bundle.unit-test
+    supportedDestinations: [macOS]
+    deploymentTarget:
+      macOS: "26.0"
+    sources:
+      - path: Tests
+    dependencies:
+      - target: LeBatteurFantome
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LeBatteurFantomeTests
+        GENERATE_INFOPLIST_FILE: YES
+        "TEST_HOST[sdk=macosx*]": "$(BUILT_PRODUCTS_DIR)/LeBatteurFantome.app/Contents/MacOS/LeBatteurFantome"
+        "BUNDLE_LOADER[sdk=macosx*]": "$(TEST_HOST)"
+
+schemes:
+  LeBatteurFantome:
+    build:
+      targets:
+        LeBatteurFantome: all
+        LeBatteurFantomeTests: [test]
+    test:
+      targets:
+        - LeBatteurFantomeTests
+      gatherCoverageData: true
